@@ -1,0 +1,40 @@
+{
+ "name": "CineCode Academy | Media, Tech & Design",
+ "short_name": "CineCode",
+ "description": "انصارالحق مبارز: فیلم‌ساز، تدوینگر و طراح گرافیک از کابل. نمونه‌کارها، خدمات و آکادمی رایگان سینه‌کد. / Film, editing and graphic design from Kabul.",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7f7f5",
+ "theme_color": "#f7f7f5",
+ "icons": [
+  {
+   "src": "assets/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "آکادمی / Academy",
+   "url": "academy.html"
+  },
+  {
+   "name": "کتابخانه / Library",
+   "url": "library.html"
+  },
+  {
+   "name": "حساب من / My account",
+   "url": "account.html"
+  },
+  {
+   "name": "نمونه‌کارها / Works",
+   "url": "works.html"
+  }
+ ]
+}
